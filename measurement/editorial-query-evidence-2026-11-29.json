@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-29",
+  "source": "The recent India Web Search Console view inspected on 27 November primarily pointed to existing article and service intents. Public search results supplied a distinct question about backup coverage.",
+  "query_evidence": [
+    {
+      "query": "What Should a Website Backup Include?",
+      "url": "https://ifasthosting.com/knowledgebase/backups/what-should-a-website-backup-include",
+      "interpretation": "Evidence of question wording. Search demand, volume and difficulty are unverified."
+    }
+  ],
+  "canonical_service": "/services/website-development/",
+  "distinct_buyer_task": "Verify a backup restores one important customer journey and identify what needs a separate recovery process.",
+  "overlap_review": [
+    "Maintenance plan assigns ongoing responsibilities.",
+    "Agency handover checklist reviews acceptance across the project.",
+    "Hosting and email cutover guide checks move dependencies."
+  ],
+  "primary_sources": [
+    "https://developer.wordpress.org/advanced-administration/security/backup/",
+    "https://www.cisa.gov/sites/default/files/publications/protecting_your_networks_from_ransomware.pdf"
+  ]
+}
