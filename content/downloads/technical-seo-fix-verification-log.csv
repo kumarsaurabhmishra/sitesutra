@@ -1,0 +1,4 @@
+Finding,Page or role,Production URL,Expected outcome,Release status,Evidence and test date,Google last crawl,Google observation,Owner,Follow-up date
+Example: unintended exclusion after template release,Bulk school orders,,Loads; no indexing block,Not checked,,,,,
+Example: unintended exclusion after template release,School uniforms (same template),,Loads; no indexing block,Not checked,,,,,
+Example: unintended exclusion after template release,Quote thank-you (intentional exclusion),,Loads; retains intentional noindex,Not checked,,,,,
