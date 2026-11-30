@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-30",
+  "source": "Google Search Console, sitesutra.in Domain property, Web, 24-hour view, observed 30 November IST. Query names only; no private performance metrics recorded.",
+  "query_evidence": [
+    {
+      "query": "technical seo audit services india",
+      "interpretation": "Supports the audit cluster, not the exact follow-up question, volume, demand or difficulty."
+    },
+    {
+      "query": "seo audit services in india",
+      "interpretation": "Close wording remains mapped to the same service page."
+    }
+  ],
+  "canonical_service": "/services/seo-marketing/",
+  "distinct_buyer_task": "Sign off on a live indexing fix using an affected page, a template peer, an intentionally excluded control, and separate live and Google observations.",
+  "overlap_review": [
+    "Audit deliverables: what evidence to request during diagnosis and handoff.",
+    "Audit or consultancy: choose the engagement type.",
+    "Audit timeline: schedule and assign the verification phase, without a worked acceptance record.",
+    "Enquiry-form release testing: verify delivery and follow-up, a different acceptance test."
+  ],
+  "primary_sources": [
+    "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag",
+    "https://support.google.com/webmasters/answer/9012289/"
+  ]
+}
