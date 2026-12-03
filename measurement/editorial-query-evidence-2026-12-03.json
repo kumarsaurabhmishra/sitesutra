@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-03",
+  "source": "SiteSutra Web Search Console reviewed December 3 IST. The 28-day report through November 29 was dominated by already-covered audit and reporting questions; the hourly report supplied the website service cluster. Public search supplied the narrower buyer task.",
+  "query_evidence": [
+    {
+      "query": "website design and development services varanasi",
+      "interpretation": "Observed service category; not evidence for demand for the pause article."
+    },
+    {
+      "query": "Temporarily pause or disable a website",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/pause-online-business",
+      "interpretation": "Public result identifies a practical decision about temporary website closures, not search demand or difficulty."
+    }
+  ],
+  "canonical_service": "/services/website-development/",
+  "distinct_buyer_task": "Suspend only future bookings, preserve support and verify reopen across saved links.",
+  "overlap_review": [
+    "Enquiry route guide selects a normal contact channel.",
+    "Form testing validates incoming messages at launch.",
+    "Maintenance assigns ongoing responsibilities.",
+    "Live SEO retest verifies indexing fixes.",
+    "Pending PR 59 reviews paid search exclusions."
+  ],
+  "primary_sources": [
+    "https://developers.google.com/search/docs/crawling-indexing/pause-online-business"
+  ]
+}
