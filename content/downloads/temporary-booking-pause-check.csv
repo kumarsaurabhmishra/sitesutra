@@ -1,0 +1,7 @@
+Stage,Route,Expected check,Owner,Status,Review date
+Pause,Direct booking link,A saved link cannot confirm visits during the paused period,,Not checked,
+Pause,Public service page,New visitors can see what is paused and when updates will appear,,Not checked,
+Pause,Existing booking support,Customers can reach a monitored channel,,Not checked,
+Pause,Saved replies and ads,No active route promises unavailable visits,,Not checked,
+Reopen,Direct booking link,Labelled test booking confirms on an available date,,Not checked,
+Reopen,Public notices and saved replies,Availability wording agrees across channels,,Not checked,
