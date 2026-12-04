@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-04",
+  "source": "SiteSutra Web Search Console report for November 2–29, reviewed December 4 IST, and a public search result for the narrower field selection question.",
+  "query_evidence": [
+    {
+      "query": "quick enquiry",
+      "interpretation": "Observed wording supports an enquiry theme only."
+    },
+    {
+      "query": "What to Include in a Quote Request Form",
+      "url": "https://dialogmaker.com/blog/what-to-include-in-a-quote-request-form/",
+      "interpretation": "Public result names the question. Demand, volume and difficulty are unverified."
+    }
+  ],
+  "canonical_service": "/services/website-development/",
+  "distinct_buyer_task": "Decide which quote request fields belong before the first reply using an intake decision and two sample submissions.",
+  "overlap_review": [
+    "WhatsApp, form or booking chooses the channel.",
+    "Enquiry form testing checks delivery and validation after the fields are set.",
+    "Website project brief scopes the site build.",
+    "Open PR 61 covers pausing bookings; open PR 59 covers paid search exclusions."
+  ],
+  "primary_sources": [
+    "https://www.w3.org/WAI/tutorials/forms/",
+    "https://www.w3.org/WAI/tutorials/forms/instructions/"
+  ]
+}
