@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-06",
+  "source": "Most recent verified SiteSutra Web report, November 6 to December 3, read December 5 IST. Related reporting wording points to the existing monthly reporting guide. Public results supply the more specific buyer question.",
+  "query_evidence": [
+    {
+      "query": "digital marketing report",
+      "interpretation": "A reporting topic signal, not proof of demand for the GA4 comparison."
+    },
+    {
+      "query": "Why can Search Console organic clicks differ from GA4 organic sessions?",
+      "url": "https://usdigitalmarketingindex.com/why-can-search-console-organic-clicks-differ-from-ga4-organic-sessions/",
+      "interpretation": "Public result confirms the question wording, not volume, demand or difficulty."
+    }
+  ],
+  "canonical_service": "/services/seo-marketing/",
+  "distinct_buyer_task": "Choose whether to investigate a discrepancy between two reports and isolate a likely reason using one changed and one unchanged page.",
+  "overlap_review": [
+    "Monthly report guide covers deciding what to report and what to do next.",
+    "Clicks vs qualified enquiries traces contact outcomes.",
+    "Search Console first 28 days reviews early visibility.",
+    "Pending drafts cover Ads exclusions, booking pauses, quote forms and Search Console ownership."
+  ],
+  "primary_sources": [
+    "https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console"
+  ]
+}
