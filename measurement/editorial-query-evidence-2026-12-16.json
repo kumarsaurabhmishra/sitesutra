@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-16",
+  "source": "SiteSutra Search Console Web query report covering October 16 through December 13, read December 16 IST. Public search result supplied the specific triage question.",
+  "query_evidence": [
+    {
+      "query": "technical seo audit services india",
+      "interpretation": "Observed commercial cluster remains on the canonical service page."
+    },
+    {
+      "query": "These pages have not been indexed, but not necessarily because of an error.",
+      "url": "https://support.google.com/webmasters/answer/7440203?hl=en",
+      "interpretation": "Public result confirms the underlying triage decision. No verified demand, volume or difficulty."
+    }
+  ],
+  "canonical_service": "/services/seo-marketing/",
+  "distinct_buyer_task": "Classify four excluded URLs against their intended use to isolate which actually needs a fix.",
+  "overlap_review": [
+    "Audit deliverables covers buying and reviewing a broad audit.",
+    "Live SEO retest covers accepting a fix after release.",
+    "URL inventory covers migration mapping.",
+    "Search Console first 28 days covers general review.",
+    "Open PRs 59 and 61–67 do not address exclusion triage."
+  ],
+  "primary_sources": [
+    "https://support.google.com/webmasters/answer/7440203?hl=en"
+  ]
+}
