@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-02",
+  "source": "Search Console Web 24-hour report observed December 2; latest visible website development wording maps to an existing service. Public search result supplies the specific buyer question.",
+  "query_evidence": [
+    {
+      "query": "website design and development services varanasi",
+      "interpretation": "Service theme only; no evidence of demand for the map question."
+    },
+    {
+      "query": "Should You Embed a Google Map on Your Contact Page?",
+      "url": "https://www.duraysdev.com/blog/should-you-embed-a-google-map-on-your-contact-page",
+      "interpretation": "Question wording only; no verified volume or difficulty."
+    }
+  ],
+  "canonical_service": "/services/website-development/",
+  "distinct_buyer_task": "Choose and test an arrival aid for a public branch or replace directions with service area guidance.",
+  "overlap_review": [
+    "Business Profile vs website: choose an initial channel.",
+    "Service page brief: explain an offer and next step.",
+    "WhatsApp, form or booking: choose an enquiry route.",
+    "Profile verification video: prove business identity, not guide a visitor to a door."
+  ],
+  "primary_sources": [
+    "https://developers.google.com/maps/documentation/urls/get-started",
+    "https://support.google.com/business/answer/9157481?hl=en"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-17",
+  "source": "SiteSutra Web query report through December 13, reviewed December 17 IST. Public results supplied the narrower buyer question.",
+  "query_evidence": [
+    {
+      "query": "digital marketing report",
+      "interpretation": "Reporting theme already served by the monthly report guide. No verified demand for the narrower question."
+    },
+    {
+      "query": "Should I use UTM parameters on internal links?",
+      "url": "https://blog.hootsuite.com/how-to-use-utm-parameters/",
+      "interpretation": "Observed public question, not volume, demand or difficulty."
+    }
+  ],
+  "canonical_service": "/digital-marketing-company-varanasi/",
+  "distinct_buyer_task": "Decide between an acquisition link label and an internal placement event for two links with the same destination.",
+  "overlap_review": [
+    "Monthly report covers what to report. Clicks vs enquiries covers lead qualification. Campaign brief covers planning. Pending PR 64 compares reporting systems, not link design."
+  ],
+  "primary_sources": [
+    "https://support.google.com/analytics/answer/10917952?hl=en",
+    "https://support.google.com/analytics/answer/6366371?hl=en"
+  ]
+}

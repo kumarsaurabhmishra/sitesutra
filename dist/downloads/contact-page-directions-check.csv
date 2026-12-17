@@ -1,0 +1,7 @@
+Check,Expected evidence,Result,Owner,Retest date
+Public visit details,Written address and hours can be read without opening a map,Not checked,,
+Phone directions,Link opens the intended branch as destination,Not checked,,
+Final turn,Route endpoint and public entrance checked in person,Not checked,,
+Arrival instructions,A first time visitor can identify the entrance from the page,Not checked,,
+Access notes,Any published accessibility details have been confirmed,Not checked,,
+Optional map,Visitors can scroll past it and use a keyboard to reach the directions link,Not checked,,
