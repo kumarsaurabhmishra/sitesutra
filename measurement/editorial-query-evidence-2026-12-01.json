@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-01",
+  "source": "SiteSutra Web Search Console, 28 days ending 29 November; leading audit, page-count and reporting queries already served. Local marketing query supports the service cluster only; public result supplies the distinct question.",
+  "query_evidence": [
+    {
+      "query": "digital marketing in varanasi",
+      "interpretation": "Service theme only, not evidence of demand for the article."
+    },
+    {
+      "query": "How to Find Negative Keywords in Google Ads",
+      "url": "https://leadup-marketing.com/blog/find-negative-keywords-in-google-ads/",
+      "interpretation": "Public result wording only, not verified demand, volume or difficulty."
+    }
+  ],
+  "canonical_service": "/digital-marketing-company-varanasi/",
+  "distinct_buyer_task": "Review paid Search terms after launch and choose exclusions without blocking relevant buyers.",
+  "overlap_review": [
+    "SEO or Google Ads: choose a channel.",
+    "Campaign landing page brief and readiness: prepare for traffic.",
+    "Monthly report: judge what changed and approve next actions.",
+    "Quote scope: compare services and fees."
+  ],
+  "primary_sources": [
+    "https://support.google.com/google-ads/answer/2472708?hl=en",
+    "https://support.google.com/google-ads/answer/2453972?hl=en"
+  ]
+}
