@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-05",
+  "source": "SiteSutra Web Search Console report for November 2–29, reviewed December 5 IST; primary search result confirms the specific permission and handover problem.",
+  "query_evidence": [
+    {
+      "query": "site ownership",
+      "interpretation": "Observed broad wording, already served by the website account ownership article. It is not evidence of demand for the more specific Search Console scenario."
+    },
+    {
+      "query": "Managing owners, users, and permissions",
+      "url": "https://support.google.com/webmasters/answer/7687615?hl=en",
+      "interpretation": "Public result documents the narrower ownership transition. Demand, volume and difficulty are unverified."
+    }
+  ],
+  "canonical_service": "/services/seo-marketing/",
+  "distinct_buyer_task": "Keep the same Search Console property accessible through a provider change and verify the former owner cannot regain access through a leftover verification method.",
+  "overlap_review": [
+    "Account ownership guide assigns initial access across tools.",
+    "Developer access guide scopes roles for a task.",
+    "Agency handover guide verifies website delivery.",
+    "Search Console first 28 days interprets visibility after launch.",
+    "Open PRs 59, 61 and 62 cover Google Ads exclusions, booking pauses, and quote forms."
+  ],
+  "primary_sources": [
+    "https://support.google.com/webmasters/answer/34592?hl=en",
+    "https://support.google.com/webmasters/answer/7687615?hl=en",
+    "https://developers.google.com/search/blog/2024/04/search-console-ownership-token-management"
+  ]
+}
