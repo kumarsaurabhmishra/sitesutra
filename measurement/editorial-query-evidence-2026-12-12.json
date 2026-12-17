@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-12",
+  "source": "No authenticated Search Console browser was available at this run. The latest previously reviewed report through December 3 covered audit and reporting themes, already served. Public results supplied the specific printed link question.",
+  "query_evidence": [
+    {
+      "query": "Will printed QR codes still work after a website redesign?",
+      "url": "https://qrpencil.com/qr-code-after-website-redesign",
+      "interpretation": "Public result question wording only. No verified demand, volume or difficulty."
+    }
+  ],
+  "canonical_service": "/services/website-development/",
+  "distinct_buyer_task": "Scan material already in circulation and decide whether a website redirect, provider update or new print is necessary.",
+  "overlap_review": [
+    "Redesign URL inventory covers general page mapping. This guide starts with physical stock and third-party redirect ownership.",
+    "Catalogue guide chooses the content format. Hosting move guide protects email.",
+    "Open PRs 59 and 61–64 cover Ads exclusions, bookings, quote intake, Search Console access and analytics discrepancies."
+  ],
+  "primary_sources": [
+    "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes"
+  ]
+}
