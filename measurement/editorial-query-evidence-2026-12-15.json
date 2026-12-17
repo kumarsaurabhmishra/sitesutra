@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-15",
+  "source": "No authenticated Search Console report was available. The topic is based on a public search result question.",
+  "query_evidence": [
+    {
+      "query": "How Do You Keep a Staging Subdomain Out of Google?",
+      "url": "https://www.pravinkumar.co/blog/how-to-keep-a-staging-subdomain-out-of-google-2026",
+      "interpretation": "Question wording only, not verified demand, volume or difficulty."
+    }
+  ],
+  "canonical_service": "/agency-partnerships/",
+  "distinct_buyer_task": "Decide who can open preview pages and files, and test access against both preview and production addresses.",
+  "overlap_review": [
+    "Agency staging review covers readiness for a client presentation, with a general release hygiene gate. This piece tests the access boundary itself.",
+    "Open PRs 59 and 61–66 do not cover preview access."
+  ],
+  "primary_sources": [
+    "https://developers.google.com/search/docs/crawling-indexing/control-what-you-share",
+    "https://developers.google.com/search/docs/crawling-indexing/block-indexing"
+  ]
+}
