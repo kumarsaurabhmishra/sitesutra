@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-14",
+  "source": "No Search Console report tab was available. The December 5 review supplied historical service context only; public results supplied the narrower buyer question.",
+  "query_evidence": [
+    {
+      "query": "Should I Create a Page for Every Town I Serve?",
+      "url": "https://www.seo-improve.co.uk/post/should-i-create-a-page-for-every-town-i-serve",
+      "interpretation": "Observed question wording, not verified demand, volume or difficulty."
+    }
+  ],
+  "canonical_service": "/services/website-development/",
+  "distinct_buyer_task": "Decide when service coverage information justifies a separate page for a town using a town swap test.",
+  "overlap_review": [
+    "Page plan sets total site scope. Service page brief explains what one page should say. Contact page directions tests how people reach a public entrance. This article decides whether a separate page is necessary.",
+    "Checked pending drafts 59 and 61–65 for topic conflicts."
+  ],
+  "primary_sources": [
+    "https://developers.google.com/search/docs/essentials/spam-policies#doorway-abuse"
+  ]
+}
