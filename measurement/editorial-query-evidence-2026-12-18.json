@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-18",
+  "source": "No usable Search Console tab was available at this run. The December 17 observed site-size query is already served by the page-plan guide. Public results supplied the separate media decision.",
+  "query_evidence": [
+    {
+      "query": "Homepage Video: What Works and What Slows Your Site",
+      "url": "https://meetbigwave.com/blog/homepage-video-best-practices",
+      "interpretation": "Evidence of a homepage media decision, not verified search demand, volume or difficulty."
+    }
+  ],
+  "canonical_service": "/services/website-development/",
+  "distinct_buyer_task": "Decide whether to commission homepage video and whether its useful content should be delivered as a photo, playable demonstration, or separate process page.",
+  "overlap_review": [
+    "Homepage plan decides what questions the page should answer. Photo brief plans still image roles and execution. This guide decides whether video adds buyer value and tests the page without it."
+  ],
+  "primary_sources": [
+    "https://web.dev/learn/performance/video-performance",
+    "https://www.w3.org/WAI/media/av/"
+  ]
+}
