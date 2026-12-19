@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-19",
+  "source": "Public search used for topic selection because a fresh Search Console query export was unavailable. The December 17 review did not record this buyer question.",
+  "query_evidence": [
+    {
+      "query": "should i change domain name when redesigning website keep old domain rebrand business website",
+      "observed_question": "Should I rebrand my website and business at the same time?",
+      "url": "https://globalbridgelabs.co.uk/blogs/rebrand-website-redesign",
+      "interpretation": "The public result provides evidence of a sequencing question, without verifying demand, volume or difficulty."
+    }
+  ],
+  "canonical_service": "/services/website-development/",
+  "distinct_buyer_task": "Decide whether a redesign warrants changing the domain and how to sequence the two releases.",
+  "overlap_review": [
+    "The URL inventory handles individual page paths after scope is known.",
+    "The business email guide covers hosting and email continuity.",
+    "The targeted fixes guide addresses whether design work is needed at all.",
+    "The open homepage video draft concerns media selection."
+  ],
+  "primary_sources": [
+    "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+    "https://support.google.com/webmasters/answer/9370220?hl=en"
+  ]
+}
