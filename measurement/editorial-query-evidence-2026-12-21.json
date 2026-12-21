@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-21",
+  "source": "Public search. No fresh Search Console query rows were available in this run.",
+  "query_evidence": [
+    {
+      "query": "Google Ads why am I getting clicks outside targeted location presence or interest local service business",
+      "observed_result": "Prevent clicks outside of your geo-targeted locations",
+      "url": "https://support.google.com/google-ads/answer/9376662?hl=en",
+      "interpretation": "Evidence of a troubleshooting question, without verified volume, demand or difficulty."
+    }
+  ],
+  "canonical_service": "/digital-marketing-company-varanasi/",
+  "distinct_buyer_task": "Decide whether to narrow campaign location targeting based on where jobs take place and who arranges them.",
+  "overlap_review": [
+    "Negative keywords covers the search phrase, while this draft covers the geographic match and service locality.",
+    "Service area pages covers website page structure.",
+    "The open homepage video draft addresses media choice."
+  ],
+  "primary_sources": [
+    "https://support.google.com/google-ads/answer/1722038?hl=en",
+    "https://support.google.com/google-ads/answer/2453994?hl=en"
+  ]
+}
