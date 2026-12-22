@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-22",
+  "source": "Public search. No fresh Search Console query rows were available in this run.",
+  "query_evidence": [
+    {
+      "query": "how to stop spam contact form without CAPTCHA small business contact form captcha accessibility W3C Cloudflare",
+      "observed_result": "Stop contact form spam without a CAPTCHA",
+      "url": "https://formgong.com/en/blog/contact-form-spam-without-captcha/",
+      "interpretation": "Evidence of a buyer task without verified demand, volume or difficulty."
+    }
+  ],
+  "canonical_service": "/services/website-development/",
+  "distinct_buyer_task": "Decide if enquiry spam warrants a verification challenge and how to preserve a usable route when it fails.",
+  "overlap_review": [
+    "Enquiry form testing covers delivery and launch sign-off.",
+    "The quote form article covers which fields to ask for.",
+    "The open video and Ads location drafts do not address form spam."
+  ],
+  "primary_sources": [
+    "https://www.w3.org/TR/turingtest/",
+    "https://developers.cloudflare.com/turnstile/get-started/server-side-validation/"
+  ]
+}
