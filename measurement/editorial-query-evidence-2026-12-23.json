@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-23",
+  "source": "Public search. Fresh Search Console query rows were unavailable in this run.",
+  "query_evidence": [
+    {
+      "query": "do you need to design tablet breakpoint separate design responsive website figma tablet design needed mobile desktop",
+      "observed_result": "Responsive Design Specs: How to Hand Off Breakpoints for Web Apps",
+      "url": "https://designify.design/blog/responsive-design-handoff",
+      "interpretation": "Evidence of a handoff question, without verified volume, demand or difficulty."
+    }
+  ],
+  "canonical_service": "/agency-partnerships/",
+  "distinct_buyer_task": "Decide which intermediate-width component states need a Figma frame and which can be specified with layout rules.",
+  "overlap_review": [
+    "The white-label brief covers the overall handoff.",
+    "The staging checklist covers release readiness and visitor tasks.",
+    "Open PRs cover homepage video, Ads geography and form spam."
+  ],
+  "primary_sources": [
+    "https://www.figma.com/resource-library/responsive-website-design/",
+    "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html"
+  ]
+}
