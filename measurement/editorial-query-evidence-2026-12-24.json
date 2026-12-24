@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-24",
+  "source": "Public search. Fresh Search Console query data was unavailable in this run.",
+  "query_evidence": [
+    {
+      "query": "how to set holiday hours Google Business Profile only appointment holiday hours special hours Google official",
+      "observed_result": "How to set Special hours",
+      "url": "https://support.google.com/business/answer/6303076?hl=en-in",
+      "interpretation": "Evidence of a user task, without verified demand, volume or difficulty."
+    }
+  ],
+  "canonical_service": "/digital-marketing-company-varanasi/",
+  "distinct_buyer_task": "Coordinate a short change in opening hours across a public listing, website pickup information and booking availability.",
+  "overlap_review": [
+    "The online booking pause guide covers a booking interruption, not published opening hours.",
+    "The Business Profile vs website guide covers which channel to start with.",
+    "Open drafts cover tablet layouts, spam, paid targeting and homepage video."
+  ],
+  "primary_sources": [
+    "https://support.google.com/business/answer/6303076?hl=en-in",
+    "https://support.google.com/business/answer/15300403?hl=en-uk"
+  ]
+}
