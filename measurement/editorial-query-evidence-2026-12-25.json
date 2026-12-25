@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-25",
+  "source": "Public search used because no current Search Console report was available.",
+  "query_evidence": [
+    {
+      "query": "Can I Ask Customers for Google Reviews?",
+      "url": "https://xenoleads.com/blog/asking-customers-for-google-reviews",
+      "interpretation": "Public question wording only. Demand, volume and difficulty are unverified."
+    }
+  ],
+  "canonical_service": "/digital-marketing-company-varanasi/",
+  "distinct_buyer_task": "Approve a neutral Google review invitation without filtering customers by satisfaction or tying a benefit to posting.",
+  "overlap_review": [
+    "Profile setup and video verification concern getting listed. Printed QR continuity concerns stable destinations during redesign. The current task is deciding how to invite reviews.",
+    "Open PRs cover holiday hours, layout, form spam, ad locations and homepage video."
+  ],
+  "primary_sources": [
+    "https://support.google.com/business/answer/7400114?hl=en",
+    "https://support.google.com/business/answer/3474122?hl=en"
+  ]
+}
