@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-26",
+  "source": "No fresh Search Console query report available. Public search supplied a business owner question.",
+  "query_evidence": [
+    {
+      "query": "How do I stop that address from showing up?",
+      "url": "https://support.google.com/business/thread/441618147/deleting-the-address-from-my-google-business-page?hl=en",
+      "interpretation": "A mobile business owner asks about a visible home address. This is wording evidence only, with no verified demand, volume or difficulty."
+    }
+  ],
+  "canonical_service": "/digital-marketing-company-varanasi/",
+  "distinct_buyer_task": "Choose whether a location is a public destination and replace misleading directions with a coverage check for a business that visits customers.",
+  "overlap_review": [
+    "Video verification covers recording proof. Map vs directions covers reaching a visitor destination. Service area pages covers page architecture.",
+    "Open drafts address review requests, holiday hours, design handoffs, spam, ad targeting and video."
+  ],
+  "primary_sources": [
+    "https://support.google.com/business/answer/3038177?hl=en",
+    "https://support.google.com/business/answer/2853879?hl=en",
+    "https://support.google.com/business/answer/9157481?hl=en"
+  ]
+}
