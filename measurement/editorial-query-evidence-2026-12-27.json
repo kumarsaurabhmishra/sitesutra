@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-27",
+  "source": "Public search. No fresh Search Console rows available in this run.",
+  "query_evidence": [
+    {
+      "query": "\"payment link\" \"payment gateway\" which one should I choose small business India payment links vs payment gateway website quote",
+      "observed_title": "Payment Link vs Payment Gateway: What's the Difference?",
+      "url": "https://payu.in/blog/?p=14918",
+      "interpretation": "Comparison language only. No verified demand, volume or difficulty."
+    }
+  ],
+  "canonical_service": "/services/website-development/",
+  "distinct_buyer_task": "Choose a collection method per order type and use two equal payments to test deposit and dispatch handling.",
+  "overlap_review": [
+    "Pricing visibility covers what to display, catalogue format covers where to present products, and quote forms cover enquiry inputs. Booking pauses cover temporarily unavailable dates.",
+    "Pending drafts address home addresses, review invitations, holiday hours, Figma, form spam, Ads targeting and video."
+  ],
+  "primary_sources": [
+    "https://razorpay.com/docs/payments/payment-links/states/",
+    "https://razorpay.com/docs/payments/payment-gateway/web-integration/standard/integration-steps/"
+  ]
+}
