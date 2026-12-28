@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-28",
+  "source": "Public search used because no current Search Console rows were available.",
+  "query_evidence": [
+    {
+      "query": "What is the difference between a preorder and a backorder?",
+      "url": "https://byexpress.com/blog/backorders-preorders-3pl-canada/",
+      "interpretation": "Observed comparison question only. No verified volume, demand or difficulty."
+    }
+  ],
+  "canonical_service": "/services/website-development/",
+  "distinct_buyer_task": "Decide when to take orders against future stock and when to offer an alert. Test colour changes and mixed dispatch dates.",
+  "overlap_review": [
+    "Catalogue format covers product presentation, URL inventory covers retirement and the booking pause covers calendars. PR 78 covers payment collection.",
+    "Other open drafts address local profiles, homepage media, CAPTCHA, Ads location and tablet layouts."
+  ],
+  "primary_sources": [
+    "https://support.google.com/merchants/answer/6324448?hl=en"
+  ]
+}
