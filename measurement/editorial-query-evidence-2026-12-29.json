@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-29",
+  "source": "No current Search Console query report was available. The December 17 observation included digital marketing report, already covered by the monthly reporting guide. Public search supplied the narrower question.",
+  "query_evidence": [
+    {
+      "query": "Should Local Service Businesses Run Google Ads 24/7?",
+      "url": "https://ppcleap.com/google-ads-ad-scheduling/",
+      "interpretation": "Observed question only. Demand, volume and difficulty are unverified."
+    }
+  ],
+  "canonical_service": "/digital-marketing-company-varanasi/",
+  "distinct_buyer_task": "Choose campaign and call asset schedules by urgency and callback capacity, then compare click, enquiry and reply times.",
+  "overlap_review": [
+    "Negative keywords cover query relevance and PR 72 covers geography. The booking pause and holiday hours articles handle availability outside paid search. The monthly report covers reporting scope.",
+    "Other pending articles cover stock, checkout, business addresses, reviews, tablet design, form spam and homepage video."
+  ],
+  "primary_sources": [
+    "https://support.google.com/google-ads/answer/6372656?hl=en",
+    "https://support.google.com/google-ads/answer/2453991?hl=en",
+    "https://support.google.com/google-ads/answer/17006726"
+  ]
+}
