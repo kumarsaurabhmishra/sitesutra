@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-30",
+  "source": "Fresh Search Console query rows were unavailable. Public Google Business Profile Community question used as buyer language.",
+  "query_evidence": [
+    {
+      "query": "How do I merge them?",
+      "url": "https://support.google.com/business/thread/355681387/i-have-two-listings-dragonfly-wellness-center-and-dragonfly-wellness-center-how-do-i-merge-them?hl=en",
+      "interpretation": "Owner describes two listings with different capitalisation. No verified search volume, demand or difficulty."
+    }
+  ],
+  "canonical_service": "/digital-marketing-company-varanasi/",
+  "distinct_buyer_task": "Distinguish a duplicate from a move, an access problem or two eligible businesses before requesting a merge.",
+  "overlap_review": [
+    "Profile verification covers recording evidence. The map guide tests travel directions. The domain move guide covers website addresses.",
+    "Open drafts cover ad schedule and geography, stock, payments, address privacy, reviews, hours, handoff, spam and video."
+  ],
+  "primary_sources": [
+    "https://support.google.com/business/answer/12756178?hl=en",
+    "https://support.google.com/business/answer/4566671?hl=en"
+  ]
+}
