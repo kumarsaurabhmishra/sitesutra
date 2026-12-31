@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-31",
+  "source": "No current Search Console query rows available. The December 17 observation included digital marketing report, already served by the monthly reporting guide. Public search supplied the narrower buyer question.",
+  "query_evidence": [
+    {
+      "query": "Should I bid on my own brand name in Google Ads?",
+      "url": "https://welbyconsulting.com/google-ads-brand-campaign-research/",
+      "interpretation": "Public FAQ wording only. No verified volume, difficulty or demand. No third-party performance figures used."
+    }
+  ],
+  "canonical_service": "/digital-marketing-company-varanasi/",
+  "distinct_buyer_task": "Decide whether branded Search advertising adds enough suitable enquiries to keep spending, including when a pause would be inconclusive.",
+  "overlap_review": [
+    "Negative keywords covers query exclusions. Monthly reporting covers report scope. Clicks and qualified enquiries covers lead classification. PRs 72 and 80 cover place and time.",
+    "Remaining open drafts cover product availability, payments, Google profile tasks, Figma, spam and video."
+  ],
+  "primary_sources": [
+    "https://support.google.com/google-ads/answer/3097241?hl=en"
+  ]
+}
