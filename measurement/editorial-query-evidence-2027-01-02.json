@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-02",
+  "source": "No current Search Console query rows were available. Public search supplied the question.",
+  "query_evidence": [
+    {
+      "query": "Should external links open in a new tab?",
+      "url": "https://briteweb.com/insights/on-page-seo/",
+      "interpretation": "Observed wording only. No verified search demand, volume or difficulty."
+    }
+  ],
+  "canonical_service": "/services/website-development/",
+  "distinct_buyer_task": "Approve a link destination behaviour by checking what a visitor must retain when returning from a reference page.",
+  "overlap_review": [
+    "The quote guide covers field selection. Form testing covers delivery. The catalogue and map guides choose content formats and destinations.",
+    "The open drafts cover blog structure, campaign settings, stock, payments, profile management, form spam, video and tablet design."
+  ],
+  "primary_sources": [
+    "https://www.w3.org/WAI/WCAG22/Techniques/general/G200",
+    "https://www.w3.org/WAI/WCAG22/Techniques/general/G201"
+  ]
+}
